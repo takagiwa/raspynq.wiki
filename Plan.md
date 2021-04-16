@@ -2,7 +2,7 @@ JTAG: supports 1.8V or above. support same cables as platform cable USB. 2.54mm 
 
 Force 3.3V mode (do not use power from target board) needed?
 
-GPIO: same pin assign. same connector. except power supply.
+GPIO: same pin assign. same connector. except power output.
 
 Size: HAT compatible. still not planning uHAT (not interesting wireless system for me. there are another solution).
 
