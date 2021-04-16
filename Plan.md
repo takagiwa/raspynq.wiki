@@ -4,4 +4,4 @@ GPIO: same pin assign. same connector. except power supply.
 
 Others: UART port. SPI (if possible). I2C (maybe not support for external). character display (maybe not). More GPIO (if available).
 
-Size: HAT compatible. half size with limited interface.
+Size: HAT compatible. still not planning uHAT (not interesting wireless system for me. there are another solution).
