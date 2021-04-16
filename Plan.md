@@ -1,0 +1,7 @@
+JTAG: supports 1.8V or above. support same cables as platform cable USB.
+
+GPIO: same pin assign. same connector. except power supply.
+
+Others: UART port. SPI (if possible). I2C (maybe not support for external). character display (maybe not). More GPIO (if available).
+
+Size: HAT compatible. half size with limited interface.
