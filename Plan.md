@@ -1,4 +1,4 @@
-JTAG: supports 1.8V or above. support same cables as platform cable USB.
+JTAG: supports 1.8V or above. support same cables as platform cable USB. 2.54mm pitch pin header may also be supported.
 
 GPIO: same pin assign. same connector. except power supply.
 
