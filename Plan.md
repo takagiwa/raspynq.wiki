@@ -6,5 +6,5 @@ GPIO: same pin assign. same connector. except power output.
 
 Size: HAT compatible. still not planning uHAT (wireless system is not interesting for me. there are another solution).
 
-Others: UART port (Grove style maybe good / socat command also good for this function). SPI (if possible). I2C (maybe not support for external). character display (maybe not). More GPIO (if available). Status LEDs (Raspberry Pi power 3.3V & 5V, target power, etc.)
+Others: UART port (Grove style maybe good / socat command also good for this function). SPI (if possible). I2C (maybe not support for external / buffer maybe needed for external). character display (maybe not). More GPIO (if available). Status LEDs (Raspberry Pi power 3.3V & 5V, target power, etc.)
 
