@@ -1,4 +1,4 @@
-JTAG: supports 1.8V or above. support same cables as platform cable USB. 2.54mm pitch pin header may also be supported.
+JTAG: supports 1.8V or above. support same cables as platform cable USB (32mm x 25mm space). 2.54mm pitch pin header may also be supported.
 
 Force 3.3V mode (do not use power from target board) needed?
 
