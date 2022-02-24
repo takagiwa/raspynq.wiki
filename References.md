@@ -17,3 +17,9 @@ https://www.xilinx.com/support/documentation/user_guides/xtp029.pdf
 https://www.xilinx.com/support/documentation/data_sheets/ds593.pdf
 
 https://japan.xilinx.com/support/documentation/boards_and_kits/smartlynq/ug1258-smartlynq-cable.pdf
+
+Seeed Studio 110990030
+
+Amphenol FCI 87606-306LF
+
+Amphenol FCI 76385-306LF
